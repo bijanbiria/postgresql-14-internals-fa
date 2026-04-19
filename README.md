@@ -1,49 +1,35 @@
-# Starlight Starter Kit: Basics
+# PostgreSQL 14 Internals - Persian Translation 🐘
 
 [![Built with Starlight](https://astro.badg.es/v2/built-with-starlight/tiny.svg)](https://starlight.astro.build)
 
-```
-npm create astro@latest -- --template starlight
-```
+> 🇮🇷 **[متن فارسی (Persian Version)](./README.fa.md)**
 
-> 🧑‍🚀 **Seasoned astronaut?** Delete this file. Have fun!
+Welcome to the repository for the Persian (Farsi) translation of the renowned book **"PostgreSQL 14 Internals"** by Egor Rogov (Postgres Professional). 
 
-## 🚀 Project Structure
+This project aims to make the deep technical knowledge of PostgreSQL's architecture accessible to the Persian-speaking developer community. The documentation website is proudly built with [Astro](https://astro.build/).
 
-Inside of your Astro + Starlight project, you'll see the following folders and files:
+## 📖 About the Book
 
-```
-.
-├── public/
-├── src/
-│   ├── assets/
-│   ├── content/
-│   │   └── docs/
-│   └── content.config.ts
-├── astro.config.mjs
-├── package.json
-└── tsconfig.json
-```
+"PostgreSQL 14 Internals" is a deep dive into the inner workings of the world's most advanced open-source relational database. This translation covers everything the original book offers, explaining complex concepts such as:
 
-Starlight looks for `.md` or `.mdx` files in the `src/content/docs/` directory. Each file is exposed as a route based on its file name.
+* **Cluster Architecture and Data Layout:** How PostgreSQL stores data on disk and in memory.
+* **Transaction Isolation (MVCC):** How concurrent access is managed without locking conflicts.
+* **Buffer Cache and WAL:** The mechanics of memory management, Write-Ahead Logging, and recovery.
+* **Locks:** The various locking mechanisms at the row, table, and system levels.
+* **Indexes:** Deep architectural insights into B-tree, GiST, SP-GiST, GIN, and BRIN indexes.
 
-Images can be added to `src/assets/` and embedded in Markdown with a relative link.
+## 🚀 Tech Stack
 
-Static assets, like favicons, can be placed in the `public/` directory.
+The web version of this translation is built as a static site generator using **[Astro](https://astro.build/)**, ensuring maximum performance, excellent SEO, and a great reading experience.
 
-## 🧞 Commands
+## 🤝 Contributing
 
-All commands are run from the root of the project, from a terminal:
+Contributions to the translation, technical reviews, or improvements to the Astro website structure are highly welcome\! Please feel free to open an Issue or submit a Pull Request.
 
-| Command                   | Action                                           |
-| :------------------------ | :----------------------------------------------- |
-| `npm install`             | Installs dependencies                            |
-| `npm run dev`             | Starts local dev server at `localhost:4321`      |
-| `npm run build`           | Build your production site to `./dist/`          |
-| `npm run preview`         | Preview your build locally, before deploying     |
-| `npm run astro ...`       | Run CLI commands like `astro add`, `astro check` |
-| `npm run astro -- --help` | Get help using the Astro CLI                     |
+## 📄 License & Credits
 
-## 👀 Want to learn more?
+  * **Original Book:** Written by Egor Rogov. All rights to the original content belong to Postgres Professional.
+  * **Translation:** Provided by [Your Name/Team].
+  * **Code License:** The source code for the Astro website is licensed under the [MIT License](https://mit-license.org/).
 
-Check out [Starlight’s docs](https://starlight.astro.build/), read [the Astro documentation](https://docs.astro.build), or jump into the [Astro Discord server](https://astro.build/chat).
+<!-- end list -->
