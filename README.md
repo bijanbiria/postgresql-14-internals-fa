@@ -29,7 +29,8 @@ Contributions to the translation, technical reviews, or improvements to the Astr
 ## 📄 License & Credits
 
   * **Original Book:** Written by Egor Rogov. All rights to the original content belong to Postgres Professional.
-  * **Translation:** Provided by [Your Name/Team].
+  * **Translation:** Provided by [Bijan Biria / DevoriaX].
+  * **Github:** [https://github.com/bijanbiria/postgresql-14-internals-fa](https://github.com/bijanbiria/postgresql-14-internals-fa)
   * **Code License:** The source code for the Astro website is licensed under the [MIT License](https://mit-license.org/).
 
 <!-- end list -->

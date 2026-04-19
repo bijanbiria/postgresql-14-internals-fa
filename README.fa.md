@@ -30,7 +30,8 @@
 ## 📄 مجوزها و منابع
 
   * **کتاب اصلی:** نوشته شده توسط Egor Rogov. تمامی حقوق محتوای اصلی متعلق به شرکت Postgres Professional می‌باشد.
-  * **ترجمه:** توسط [نام شما / نام تیم] انجام شده است.
+  * **ترجمه:** توسط [بیژن بی ریا] انجام شده است.
+  * **آدرس گیت هاب:** [https://github.com/bijanbiria/postgresql-14-internals-fa](https://github.com/bijanbiria/postgresql-14-internals-fa)
   * **مجوز کدهای سایت:** کدهای مربوط به سایت Astro تحت لایسنس [MIT](https://mit-license.org/) منتشر شده‌اند.
 
 <!-- end list -->
